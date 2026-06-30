@@ -269,3 +269,23 @@ ls -d ~/RTA_Examen_*
 cp -r ~/RTA_Examen_20260628
 cp -r ~/RTA_Examen_20260628 .
 history -a
+cp ~/.bash_history .
+ls -l
+ls -la
+git init
+git remote add origin https://github.com/aguirrealexis237/UTNFRA_SO_Recu_2do_TP_aguirre.git
+git add .
+git commit -m "Punto A"
+git push -u origin master
+ls -l ~/RTA_Examen_20260628
+ls -l ~/UTNFRA_SO_Recu_2do_TP_aguirre/RTA_Examen_20260628/
+cd ~/UTNFRA_SO_Recu_2do_TP_aguirre
+git add .
+git commit -m "Punto A"
+git push origin master
+cp /usr/local/bin/*_clasif_animales.sh ~/RTA_Examen_20260628/
+cp /tmp/animales.txt ~/RTA_Examen_20260628/
+cp -r /tmp/Animales ~/RTA_Examen_20260628/
+history -a
+cd ~/UTNFRA_SO_Recu_2do_TP_aguirre
+cp ~/.bash_history
